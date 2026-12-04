@@ -134,3 +134,20 @@ a{color:inherit}
   *,*::before,*::after{transition:none!important;scroll-behavior:auto!important}
 }
 @media (max-width:640px){.hero__content{padding-bottom:96px}.hero__pause{bottom:30px;left:max(4vw,22px);right:auto}}
+
+/* cores das redes ao passar o cursor (ou focar pelo teclado) */
+.rows span{transition:color .25s,text-shadow .25s,transform .25s}
+.rows a:hover span,.rows a:focus-visible span{transform:translateX(8px)}
+.rows .r-ig:hover span,.rows .r-ig:focus-visible span{color:#D6B36A;text-shadow:0 0 18px rgba(214,179,106,.45)}
+.rows .r-sp:hover span,.rows .r-sp:focus-visible span{color:#1ED760;text-shadow:0 0 18px rgba(30,215,96,.4)}
+.rows .r-fb:hover span,.rows .r-fb:focus-visible span{color:#1877F2;text-shadow:0 0 18px rgba(24,119,242,.45)}
+/* TikTok: preto brilhante — letra preta com contorno luminoso e reflexo passando */
+.rows .r-tt:hover span,.rows .r-tt:focus-visible span{
+  color:transparent;
+  background:linear-gradient(100deg,#000 0%,#000 38%,#5a5a5a 48%,#000 58%,#000 100%) 0 0/250% 100%;
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-stroke:1px rgba(255,255,255,.55);
+  filter:drop-shadow(-2px 0 0 #25F4EE) drop-shadow(2px 0 0 #FE2C55) drop-shadow(0 0 10px rgba(255,255,255,.25));
+  animation:tt-shine 1.4s ease-in-out infinite;
+}
+@keyframes tt-shine{from{background-position:100% 0}to{background-position:0 0}}
