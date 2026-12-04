@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mestre Jota · cantor e compositor de funk · álbum Versátil</title>
+<meta name="description" content="Site oficial do Mestre Jota, cantor e compositor de funk de Porto Seguro (BA). Ouça a prévia do álbum Versátil, assista ao clipe de Obstáculo e contrate shows.">
+<link rel="canonical" href="https://mestrejota.mus.br/site/">
+<meta name="theme-color" content="#1B0733">
+<meta property="og:type" content="music.musician">
+<meta property="og:title" content="Mestre Jota · álbum Versátil">
+<meta property="og:description" content="Ouça a prévia das 4 faixas, assista ao clipe e contrate shows.">
+<meta property="og:url" content="https://mestrejota.mus.br/site/">
+<meta property="og:image" content="https://mestrejota.mus.br/site/assets/og.jpg">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/rotulo-versatil.webp">
+<link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/rotulo-versatil.webp" as="image">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "Mestre Jota",
+  "genre": "Funk",
+  "url": "https://mestrejota.mus.br/site/",
+  "image": "https://mestrejota.mus.br/site/assets/og.jpg",
+  "foundingLocation": "Porto Seguro, BA",
+  "sameAs": [
+    "https://www.instagram.com/mestrejotajota/",
+    "https://www.tiktok.com/@mestrejota00",
+    "https://open.spotify.com/album/2TlEj97tIkzycEV5J6or1B",
+    "https://www.youtube.com/watch?v=JuxfsCKDONA"
+  ],
+  "album": {
+    "@type": "MusicAlbum",
+    "name": "Versátil",
+    "numTracks": 4,
+    "track": [
+      {"@type": "MusicRecording", "name": "Obstáculo", "byArtist": "Mestre Jota, Afegão MC"},
+      {"@type": "MusicRecording", "name": "Neguin"},
+      {"@type": "MusicRecording", "name": "Igual Neymar"},
+      {"@type": "MusicRecording", "name": "Evoque"}
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#topo" aria-label="Mestre Jota, início">Mestre Jota</a>
+  <nav aria-label="Seções">
+    <ul class="nav__links">
+      <li><a href="#musica">Música</a></li>
+      <li><a href="#clipe">Clipe</a></li>
+      <li><a href="#bastidores">Bastidores</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn--small btn--yellow" href="#shows">Contratar show</a>
+</header>
+
+<main id="conteudo">
+
+<!-- HERO: o disco -->
+<section class="hero" id="topo">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="hero__text">
+      <h1 class="hero__name"><span>Mestre</span><span>Jota</span></h1>
+      <p class="hero__lead">Cantor e compositor de funk de Porto Seguro, na Bahia. O álbum <strong>Versátil</strong> tem quatro faixas — escolha uma e ouça a prévia.</p>
+
+      <ol class="tracks" id="musica" aria-label="Faixas do álbum Versátil">
+        <li><button class="track" data-start="0" data-end="15.4" type="button">
+          <span class="track__n">1</span><span class="track__t">Obstáculo</span><span class="track__f">com Afegão MC</span>
+          <span class="track__bar" aria-hidden="true"><i></i></span></button></li>
+        <li><button class="track" data-start="15.4" data-end="23.5" type="button">
+          <span class="track__n">2</span><span class="track__t">Neguin</span><span class="track__f"></span>
+          <span class="track__bar" aria-hidden="true"><i></i></span></button></li>
+        <li><button class="track" data-start="23.5" data-end="38.9" type="button">
+          <span class="track__n">3</span><span class="track__t">Igual Neymar</span><span class="track__f"></span>
+          <span class="track__bar" aria-hidden="true"><i></i></span></button></li>
+        <li><button class="track" data-start="38.9" data-end="53.5" type="button">
+          <span class="track__n">4</span><span class="track__t">Evoque</span><span class="track__f"></span>
+          <span class="track__bar" aria-hidden="true"><i></i></span></button></li>
+      </ol>
+      <p class="tracks__hint" id="trackStatus" aria-live="polite">Toque numa faixa para ouvir a prévia.</p>
+
+      <div class="hero__cta">
+        <a class="btn btn--yellow" href="https://open.spotify.com/intl-pt/album/2TlEj97tIkzycEV5J6or1B" target="_blank" rel="noopener">Ouvir no Spotify</a>
+        <a class="btn btn--ghost" href="#clipe">Assistir ao clipe</a>
+      </div>
+    </div>
+
+    <div class="deck" aria-hidden="true">
+      <div class="disc" id="disc">
+        <div class="disc__grooves"></div>
+        <div class="disc__label"><img src="assets/rotulo-versatil.webp" alt="" width="600" height="600"></div>
+        <div class="disc__hole"></div>
+      </div>
+      <div class="disc__shine"></div>
+      <div class="arm" id="arm"><div class="arm__base"></div><div class="arm__rod"><div class="arm__head"></div></div></div>
+      <img class="deck__logo" src="assets/logo-versatil.webp" alt="" width="1000" height="296">
+    </div>
+  </div>
+  <audio id="previa" src="assets/previa-versatil.mp3" preload="none"></audio>
+</section>
+
+<div class="tape" aria-hidden="true"><div class="tape__track">
+  <span>Versátil</span><span>Obstáculo</span><span>Neguin</span><span>Igual Neymar</span><span>Evoque</span><span>Mestre Jota</span>
+  <span>Versátil</span><span>Obstáculo</span><span>Neguin</span><span>Igual Neymar</span><span>Evoque</span><span>Mestre Jota</span>
+</div></div>
+
+<!-- CLIPE -->
+<section class="sec sec--clipe" id="clipe">
+  <div class="wrap">
+    <h2 class="h2">Obstáculo, o clipe</h2>
+    <p class="sec__lead">A primeira faixa do Versátil, com participação do Afegão MC.</p>
+    <div class="yt" data-id="JuxfsCKDONA">
+      <img src="https://i.ytimg.com/vi/JuxfsCKDONA/maxresdefault.jpg" alt="Cena do clipe Obstáculo" loading="lazy" width="1280" height="720">
+      <button class="yt__play" type="button" aria-label="Assistir ao clipe Obstáculo no player do YouTube"><span></span></button>
+    </div>
+    <a class="link" href="https://www.youtube.com/watch?v=JuxfsCKDONA" target="_blank" rel="noopener">Abrir no YouTube</a>
+  </div>
+</section>
+
+<!-- BASTIDORES -->
+<section class="sec sec--bts" id="bastidores">
+  <div class="wrap bts">
+    <div class="bts__video">
+      <video id="btsVideo" src="assets/bastidores.mp4" poster="assets/bastidores-poster.jpg" preload="none" playsinline controls width="720" height="1280"></video>
+    </div>
+    <div class="bts__text">
+      <h2 class="h2">Do estúdio para o disco</h2>
+      <p>A gravação crua, em preto e branco, até a hora em que a versão final entra — e a cor volta junto com o grave.</p>
+      <p>Os trechos do estúdio aparecem sincronizados com a música pronta: é a mesma voz, o mesmo verso, antes e depois da mixagem.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sec sec--sobre" id="sobre">
+  <div class="wrap sobre">
+    <figure class="sobre__foto">
+      <img src="assets/mestre-jota-estudio.webp" alt="Mestre Jota gravando no estúdio, de fone, diante do microfone" loading="lazy" width="1080" height="1920">
+    </figure>
+    <div class="sobre__text">
+      <h2 class="h2 h2--dark">Quem é o Mestre Jota</h2>
+      <p>Mestre Jota é o nome artístico de Samuel Cristovam da Silva, cantor e compositor nascido em São Paulo e hoje em Porto Seguro, na Bahia.</p>
+      <p>Ele escreve as próprias letras e leva para o funk o que vive na quebrada: superação, conquista e a vitória de quem vem da favela. É isso que costura as quatro faixas do Versátil, de Obstáculo a Evoque.</p>
+      <p class="sobre__assina">Composição, voz e visão: Mestre Jota.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SHOWS -->
+<section class="sec sec--shows" id="shows">
+  <div class="wrap shows">
+    <h2 class="shows__title">Leve o Mestre Jota para o seu evento</h2>
+    <p class="shows__lead">Shows, bailes, festas e parcerias. Mande uma mensagem com a data, a cidade e o tipo de evento que a equipe responde pelo WhatsApp.</p>
+    <a class="btn btn--dark btn--big" id="whats" href="#" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</section>
+
+<!-- REDES -->
+<section class="sec sec--redes" id="redes">
+  <div class="wrap">
+    <h2 class="h2">Siga</h2>
+    <ul class="redes">
+      <li><a href="https://www.instagram.com/mestrejotajota/" target="_blank" rel="noopener"><span>Instagram</span><em>@mestrejotajota</em></a></li>
+      <li><a href="https://www.tiktok.com/@mestrejota00" target="_blank" rel="noopener"><span>TikTok</span><em>@mestrejota00</em></a></li>
+      <li><a href="https://open.spotify.com/intl-pt/album/2TlEj97tIkzycEV5J6or1B" target="_blank" rel="noopener"><span>Spotify</span><em>Ouvir o álbum</em></a></li>
+      <li><a href="https://www.youtube.com/watch?v=JuxfsCKDONA" target="_blank" rel="noopener"><span>YouTube</span><em>Clipe de Obstáculo</em></a></li>
+      <li><a href="https://www.facebook.com/share/1ETpcaNRJs/" target="_blank" rel="noopener"><span>Facebook</span><em>Página oficial</em></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <p>© 2026 Mestre Jota. Todos os direitos reservados.</p>
+    <a class="foot__qt" href="https://quasartcode.com.br" target="_blank" rel="noopener">
+      <span>Desenvolvido pela</span>
+      <img src="assets/quasartcode-branco.webp" alt="QuasarTcode" width="500" height="250" loading="lazy">
+    </a>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
